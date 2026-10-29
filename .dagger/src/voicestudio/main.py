@@ -16,6 +16,8 @@ from typing import Annotated
 import dagger
 from dagger import DefaultPath, Doc, Ignore, dag, function, object_type
 
+import utils.transport
+import utils.session
 # Keep the build context small and stable: caches key on these contents, so
 # anything churny and irrelevant here would invalidate every step.
 IGNORE = [
